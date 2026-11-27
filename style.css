@@ -63,3 +63,16 @@ footer{margin-top:30px;color:var(--sub);font-size:.78rem;border-top:1px solid va
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .exam{background:#fff7d6;border:1px solid #f2d36b;border-radius:10px;padding:8px 12px;font-size:.85rem;margin:.6rem 0 0}
 .examcta{margin:14px 0 4px}
+table.subj{width:100%;border-collapse:collapse;font-size:.88rem}
+table.subj td{padding:7px 4px;border-top:1px solid var(--line);vertical-align:middle}
+table.subj td:nth-child(2){white-space:nowrap;color:var(--sub)}
+table.subj td:last-child{width:42%;white-space:nowrap}
+.bar{display:inline-block;width:60%;height:8px;background:var(--line);border-radius:999px;overflow:hidden;vertical-align:middle}
+.bar i{display:block;height:100%}
+details summary{cursor:pointer;font-weight:700;color:var(--green)}
+.write .prompt{font-weight:700;margin:.2rem 0 .6rem}
+.write textarea{width:100%;min-height:110px;font:inherit;font-size:1rem;padding:12px;border-radius:12px;border:2px solid var(--line)}
+.write textarea:focus{outline:none;border-color:var(--green)}
+.write .model{background:var(--green-soft);border-radius:12px;padding:12px 14px;margin-top:10px}
+.write .keys li{list-style:none;margin-left:-1.2rem}
+.write .keys input{width:22px;height:22px;vertical-align:middle;margin-right:6px}
