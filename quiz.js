@@ -11,7 +11,11 @@
     const st = { qs, i: 0, right: 0, missed: [] };
     function show() {
       if (st.i >= st.qs.length) return done();
-      const q = st.qs[st.i];
+      const q0 = st.qs[st.i];
+      // 보기 순서를 매번 섞는다 — 정답 위치가 한쪽에 몰리지 않게
+      const order = q0.choices.map((_, k) => k);
+      for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+      const q = Object.assign({}, q0, { choices: order.map(k => q0.choices[k]), answer: order.indexOf(q0.answer) });
       el.innerHTML = `
         <div class="meta"><span>${st.i + 1} / ${st.qs.length}</span><span>맞힌 문제 ${st.right}</span></div>
         <div class="progress"><i style="width:${(st.i / st.qs.length) * 100}%"></i></div>
