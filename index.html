@@ -1,163 +1,170 @@
 <!doctype html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>파크골프 경기규칙 문제은행 | 파크골프 한 수</title>
-<meta name="description" content="대한파크골프협회 경기규칙(2024.02.05 개정) 기준, 헷갈리는 상황을 그림으로 보고 푸는 무료 문제은행. 로그인 없이 바로 풀고 채점.">
-<style>
-  :root{
-    --bg:#f6f8f3; --card:#fff; --ink:#1c2a1f; --sub:#4c5d50; --line:#d9e2d3;
-    --green:#1f6f3f; --green-soft:#e3f1e6; --red:#b3261e; --red-soft:#fbe7e5; --accent:#f2c230;
-  }
-  *{box-sizing:border-box}
-  html{font-size:20px}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.55;word-break:keep-all}
-  .wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}
-  header h1{font-size:1.5rem;margin:.2rem 0 .3rem;line-height:1.3}
-  header p{margin:0;color:var(--sub);font-size:.9rem}
-  .brand{display:inline-block;background:var(--accent);color:#1c1c1c;font-weight:700;font-size:.8rem;padding:.15rem .7rem;border-radius:999px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:18px}
-  .topics{display:grid;gap:12px}
-  button{font:inherit;cursor:pointer}
-  .big{display:block;width:100%;text-align:left;font-size:1.05rem;padding:16px 18px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink);min-height:60px}
-  .big:hover{border-color:var(--green)}
-  .big small{display:block;color:var(--sub);font-size:.8rem}
-  .primary{background:var(--green);color:#fff;border-color:var(--green);text-align:center;font-weight:700}
-  .row{display:flex;gap:10px;flex-wrap:wrap}
-  .row .big{flex:1 1 200px;text-align:center}
-  .progress{height:10px;background:var(--line);border-radius:999px;overflow:hidden;margin:4px 0 14px}
-  .progress i{display:block;height:100%;background:var(--green);width:0}
-  .meta{display:flex;justify-content:space-between;color:var(--sub);font-size:.85rem}
-  .q{font-size:1.2rem;font-weight:700;margin:.3rem 0 1rem}
-  .choices{display:grid;gap:10px}
-  .choice{display:flex;gap:12px;align-items:flex-start}
-  .choice .no{flex:0 0 2rem;height:2rem;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:700}
-  .choice.right{border-color:var(--green);background:var(--green-soft)}
-  .choice.wrong{border-color:var(--red);background:var(--red-soft)}
-  .choice[disabled]{cursor:default}
-  .verdict{font-size:1.2rem;font-weight:800;margin:1rem 0 .4rem}
-  .verdict.ok{color:var(--green)} .verdict.no{color:var(--red)}
-  .why{margin:.2rem 0 .4rem}
-  .ref{color:var(--sub);font-size:.85rem}
-  figure{margin:14px 0 0}
-  figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#7fb069}
-  .score{font-size:2.4rem;font-weight:800;color:var(--green);margin:.2rem 0}
-  .review li{margin:.5rem 0}
-  footer{margin-top:28px;color:var(--sub);font-size:.8rem}
-  footer a{color:var(--green)}
-  a.yt{display:block;text-align:center;text-decoration:none;margin-top:12px}
-  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header>
-    <span class="brand">파크골프 한 수</span>
-    <h1>파크골프 경기규칙 문제은행</h1>
-    <p>대한파크골프협회 경기규칙(2024.02.05 개정) 기준 · 로그인 없이 바로 풀고 채점돼요.</p>
-  </header>
-  <main id="app"></main>
-  <footer>
-    <p>이 문제은행은 경기규칙을 쉽게 익히도록 <strong>조항을 요약</strong>해 만든 비공식 학습 자료예요. 원문은 대한파크골프협회 홈페이지 「정관·제규정」에서 확인할 수 있고, 대회마다 로컬 룰이 다를 수 있어요. 자격 시험의 실제 출제 문제가 아닙니다.</p>
-    <p>틀린 내용을 발견하시면 유튜브 영상 댓글로 알려 주세요. · 마지막 수정 <span id="upd"></span></p>
-  </footer>
-</div>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>파크골프 경기규칙 위키</title><meta name="description" content="파크골프 경기규칙(2024.02.05 개정)을 상황별 문서와 확인 문제로 정리한 무료 위키. OB·티샷·분실구·스코어카드.">
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="wrap">
+<div class="top"><a class="home" href="index.html"><span>파크골프 한 수</span>파크골프 경기규칙 위키</a>
+<nav><a href="index.html">대문</a><a href="quiz.html">문제은행</a></nav></div>
+<h1 style="margin-top:18px">파크골프 경기규칙 위키</h1>
+<p>헷갈리는 파크골프 경기규칙을 <strong>상황별 문서</strong>로 정리하고, 문서마다 <strong>확인 문제</strong>를 붙였어요. 로그인 없이 읽고 풀 수 있어요.</p>
+<input class="search" id="q" type="search" placeholder="찾을 말 — 예: OB, 헛스윙, 스코어카드" aria-label="문서 찾기">
+<p class="empty" id="empty">맞는 문서가 없어요. 다른 말로 찾아보세요.</p>
+<section class="card group"><h2>기본 · 벌타</h2><ul class="doclist"><li data-s="파크골프 경기의 기본 — 클럽 1개, 공 1개 클럽 하나와 공 하나로, 한 홀씩 타수를 더해 총타수로 순위를 정한다.    한 줄로
+클럽   하나  , 공   하나  로 첫 홀 티잉 그라운드에서 시작해 홀마다 타수를 더하고, 모든 홀의 합계(총타수)로 순위를 정해요.
+
+   규칙
+    클럽은 하나만   씁니다. 경기 중에 클럽이 부러지거나 잃어버렸을 때만 다른 클럽으로 바꿀 수 있고, 이때도 동반자 확인이나 대회본부 검사를 받아요. 클럽에 경기에 영향을 주는 부속물을 달아도 안 돼요. 어기면   실격  .
+  한 번 친 공을 집어 들고   원래 자리로 돌아가 다시 칠 수 없어요  (규칙에 따로 정한 경우는 예외).
+  동반자끼리 「이번 벌타는 없던 걸로 하자」처럼   규칙을 빼거나 벌타를 면제하기로 합의하면, 합의한 사람 모두 실격  이에요.
+
+   공이 상했을 때
+  금이 가거나 찌그러진 공은 경기에 맞지 않는 공이에요. 그 홀을 치는 중에   벌타 없이   동반자에게 확인시키겠다고 말하고, 볼 마커로   마크한 뒤   집어 듭니다.
+  동반자가 「맞지 않는 공」이라고 확인해 주면 예비 공으로 바꿔 마크한 자리에 놓고 쳐요. 확인을 못 받으면 원래 공을 그대로 놓고 칩니다.
+  친 공이   두 조각  으로 갈라졌다면 그 타는 없던 것으로 하고, 친 자리에서 예비 공으로   벌타 없이   다시 칩니다.
+
+   헷갈리는 것
+  「합의해서 봐주기」는 친절이 아니라   실격 사유  예요. 벌타는   penalty kinds 벌타의 종류  에 따라 그대로 적용해요.
+"><a href="basics.html"><span class="n">문제 4</span><b>파크골프 경기의 기본 — 클럽 1개, 공 1개</b><small>클럽 하나와 공 하나로, 한 홀씩 타수를 더해 총타수로 순위를 정한다.</small></a></li><li data-s="벌타의 종류 — 2벌타 · 1타 가산 · 매너 위반 · 실격 파크골프의 벌타는 전부 2타. 1벌타는 없다. 대신 「1타 가산」「매너 위반」「실격」을 구분한다.    한 줄로
+파크골프의   벌타는 모두 2타  예요. 일반 골프처럼 1벌타는 없어요.
+
+   네 가지를 구분하세요
+    2벌타   — 규칙을 어긴 벌. 예: 티 없이 티샷, ob, 분실구, 언플레이어블.
+    1타 가산   — 벌이 아니라 「친 것으로 센다」는 뜻. 예: 티샷이 헤드에 살짝 스쳐 떨어짐, 연습 스윙에 공이 맞음 →   tee fall 티에서 떨어진 공  .
+    매너(에티켓) 위반   — 타수는 그대로, 대신 매너 위반으로 기록. 예: 티샷 헛스윙, 연습 스윙 2번 이상, 개인전에서 치는 순서를 어김.
+    실격   — 그날 경기에서 빠짐. 예: 경기 당일 코스에서 공 치는 연습, 클럽 2개 사용, 벌타 면제 합의, 스코어카드를 실제보다 적게 적어 냄.
+
+   헷갈리는 것
+  「헛스윙」은 일반 골프에서는 1타지만 파크골프 티샷에서는   타수가 아니라 매너 위반  이에요 →   tee up 티업 규칙  .
+"><a href="penalty-kinds.html"><span class="n">문제 1</span><b>벌타의 종류 — 2벌타 · 1타 가산 · 매너 위반 · 실격</b><small>파크골프의 벌타는 전부 2타. 1벌타는 없다. 대신 「1타 가산」「매너 위반」「실격」을 구분한다.</small></a></li><li data-s="스코어카드와 경기 진행 — 적게 적으면 실격 홀마다 조원끼리 타수를 확인하고, 끝나면 모두 서명해 제출한다. 실제보다 적게 적으면 실격, 많이 적으면 그대로.    한 줄로
+홀이 끝날 때마다 조원끼리 타수를 확인하고, 경기가 끝나면   모두 서명해서   대회본부에 바로 제출해요.
+
+   규칙
+  내 카드에는   동반자 전원의 타수  를 적어요(심판이 있거나 전자기기를 쓰는 대회는 방법이 다를 수 있어요).
+  카드를 내지 않거나   서명을 빠뜨리면 실격  .
+  서명해서 낸 카드는   고칠 수 없어요  .
+  어떤 홀 타수나 합계를   실제보다 적게   적어 내면   실격  . 반대로   많이   적어 냈다면 그 타수가   그대로   인정돼요.
+
+   경기 속도
+  일부러 늦게 치면 안 되고, 홀이 끝나면 바로 다음 홀로 이동해서 카드를 적어요.
+    앞 조와 2홀 이상 벌어지면  , 사유에 따라 대회본부가   조원 모두에게 2벌타  를 줄 수 있어요. 공 찾느라 3분을 넘기는 것도 지연이에요 →   lost ball 분실구  .
+"><a href="scorecard.html"><span class="n">문제 4</span><b>스코어카드와 경기 진행 — 적게 적으면 실격</b><small>홀마다 조원끼리 타수를 확인하고, 끝나면 모두 서명해 제출한다. 실제보다 적게 적으면 실격, 많이 적으면 그대로.</small></a></li><li data-s="2클럽 처치 — 깃대를 보고, 뒤쪽 반원 안에 공을 집어 옮겨 놓을 때는 깃대를 보고 서서 양팔을 벌린 좌우 2클럽 이내, 홀컵에서 멀어지는 쪽(후방) 반원 안에 놓는다.    한 줄로
+ob · 언플레이어블 · 분실구처럼 공을 집어 다른 자리에 놓을 때는   깃대를 보고 서서 양팔을 벌리고, 좌우 2클럽 이내의 「뒤쪽 반원」   안에 놓아요. 홀컵 쪽으로 가까워지면 안 됩니다.
+
+   기준점은 상황마다 달라요
+    ob   — 두 ob 말뚝(선)의 바깥으로 벗어난 지점 →   ob relief ob 처치  
+    언플레이어블   — 공이 멈춰 있는 지점 →   unplayable 언플레이어블  
+    분실구   — 없어졌다고 보는 지점에서 가장 가까운, 서서 칠 수 있는 곳 →   lost ball 분실구  
+    예비 홀컵 위 · 수리지 · 캐주얼 워터 · 배수구 · 스프링클러   — 예비 홀컵은 클럽 헤드 2개 길이만큼, 나머지는 페어웨이 좌우 가까운 쪽 경계에서 2클럽 이내로 옮겨요.
+
+   어기면
+  홀컵에 가깝게 놓거나 2클럽을 넘게 옮기면   2벌타  .
+
+   헷갈리는 것
+  「2클럽」은 반지름이에요. 양팔을 벌린 선이 반원의 지름이고, 그 선보다   깃대 반대쪽(뒤쪽)   반원만 쓸 수 있어요.
+"><a href="two-club.html"><span class="n">문제 1</span><b>2클럽 처치 — 깃대를 보고, 뒤쪽 반원 안에</b><small>공을 집어 옮겨 놓을 때는 깃대를 보고 서서 양팔을 벌린 좌우 2클럽 이내, 홀컵에서 멀어지는 쪽(후방) 반원 안에 놓는다.</small></a></li></ul></section><section class="card group"><h2>티잉 그라운드 · 순서</h2><ul class="doclist"><li data-s="치는 순서와 「오너」 첫 홀은 제비뽑기나 가위바위보, 다음 홀부터는 앞 홀 타수가 적은 사람부터. 티샷 뒤에는 깃대에서 먼 공부터.    한 줄로
+홀에서 가장 먼저 칠 권리를 가진 사람을   「오너」  라고 해요.
+
+   티샷 순서
+    첫 홀  : 순서 뽑기나 가위바위보로 이긴 사람부터.
+    다음 홀부터  : 앞 홀 타수가   가장 적은 사람  이 오너. 같으면 그 앞 홀 타수로 가려요.
+
+   티샷 다음
+    깃대에서 가장 먼 공  부터 칩니다. 거리가 비슷하면 서로 정하고, 못 정하면 이전 순서대로.
+
+   어기면
+  개인전이나 단체전 팀 사이에서 순서를 어기면   매너 위반(무벌타)  .
+  단, 팀이 공 하나로 번갈아 치는   포섬  이나 베스트 볼 포섬에서는 순서를 어긴 팀에   2벌타  .
+"><a href="order.html"><span class="n">문제 2</span><b>치는 순서와 「오너」</b><small>첫 홀은 제비뽑기나 가위바위보, 다음 홀부터는 앞 홀 타수가 적은 사람부터. 티샷 뒤에는 깃대에서 먼 공부터.</small></a></li><li data-s="연습 — 공 치는 연습은 실격, 연습 스윙은 1번 경기 당일 코스 안에서 공을 치는 연습은 실격. 샷 전 빈 연습 스윙은 필요할 때 1번만, 2번 이상은 매너 위반.    한 줄로
+  공을 치는 연습  과   빈 연습 스윙  은 전혀 다르게 다뤄요.
+
+   공을 치는 연습
+  경기   당일 코스 안에서  , 또는   경기 중에   공을 치는 연습은 안 돼요. 어기면   실격  .
+
+   연습 스윙
+  샷 전에 필요하면   1번만  .   2번 이상은 매너 위반  (벌타는 아님).
+  연습 스윙에 공이 맞았다면   친 것으로 세요   →   tee fall 티에서 떨어진 공  .
+"><a href="practice.html"><span class="n">문제 2</span><b>연습 — 공 치는 연습은 실격, 연습 스윙은 1번</b><small>경기 당일 코스 안에서 공을 치는 연습은 실격. 샷 전 빈 연습 스윙은 필요할 때 1번만, 2번 이상은 매너 위반.</small></a></li><li data-s="티에서 떨어진 공 — 「쳤느냐」가 기준 스윙 전에 떨어지면 다시, 티샷하다 스쳐 떨어지면 1타. 티잉 그라운드 안에 멈추면 그대로 이어서, 뒤로 가면 ob.    한 줄로
+공이 티에서 떨어졌을 때는   「치려고 스윙했느냐」  가 기준이에요.
+
+   경우별
+    스윙 전에   떨어짐 → 벌타 없이 다시 올려요.
+    티샷을 했는데   헤드에 살짝 스치거나 바람에 떨어짐 →   친 것(1타)  으로 세요.
+  샷 전   연습 스윙에 공이 맞음   → 친 것으로 세고, 공이 멈춘 곳에서 다음 샷.
+  티샷한 공이   티잉 그라운드 안에   멈춤 → 다시 티에 올리지 않고 그대로 이어서 세컨드 샷.
+  티샷한 공이 장애물에 맞고   티잉 그라운드 뒤에   멈춤 →   ob  . 뒤쪽 경계선을 벗어난 지점에서 깃대를 보고 2클럽 이내에 놓고 칩니다 →   two club 2클럽 처치  .
+"><a href="tee-fall.html"><span class="n">문제 4</span><b>티에서 떨어진 공 — 「쳤느냐」가 기준</b><small>스윙 전에 떨어지면 다시, 티샷하다 스쳐 떨어지면 1타. 티잉 그라운드 안에 멈추면 그대로 이어서, 뒤로 가면 OB.</small></a></li><li data-s="티업 규칙 — 티 위에, 구역 안에서, 표시물 없이 홀마다 티 위에 공을 올려 정해진 티잉 그라운드 안에서 친다. 발이 나가거나 방향 표시물을 놓으면 2벌타.    한 줄로
+홀마다   티 위에 공을 올려  , 정해진   티잉 그라운드 안에서   칩니다.
+
+   2벌타가 되는 경우
+  티 없이 공을 잔디에 놓고 티샷.
+  정해진 티잉 그라운드가 아닌 곳에서 티샷.
+    발이 조금이라도   티잉 그라운드 밖으로 나간 채 티샷.
+  방향을 잡으려고   표시물을 공 앞에 놓고   티샷(눈으로 중간 목표를 정해 보는 건 괜찮아요).
+
+   벌타 없이 다시 치는 경우
+  치려는 동작이 아니었는데 클럽이 닿아 공이 티에서 떨어짐 → 타수에 넣지 않고 다시.
+
+   헛스윙
+  티샷에서 공을   아예 못 맞히면   친 것으로 세지 않아요. 대신   매너 위반  이에요. 일반 골프(헛스윙도 1타)와 달라요.
+
+   헷갈리는 것
+  스윙을 했는데 살짝 스쳐서 떨어졌다면 이야기가 달라져요 →   tee fall 티에서 떨어진 공  .
+"><a href="tee-up.html"><span class="n">문제 5</span><b>티업 규칙 — 티 위에, 구역 안에서, 표시물 없이</b><small>홀마다 티 위에 공을 올려 정해진 티잉 그라운드 안에서 친다. 발이 나가거나 방향 표시물을 놓으면 2벌타.</small></a></li></ul></section><section class="card group"><h2>OB · 분실 · 언플레이어블</h2><ul class="doclist"><li data-s="분실구 — 찾는 시간 3분, 2벌타 공을 찾는 시간은 3분. 못 찾으면 2벌타, 없어졌다고 보는 지점에서 2클럽 처치. 분실 처리 후 친 뒤 찾아도 분실구.    한 줄로
+공을 찾는 시간은   3분  . 못 찾으면   2벌타  를 받고, 없어졌다고 보는 지점에서   two club 2클럽 처치  로 예비 공을 놓고 쳐요.
+
+   규칙
+  예비 공이 없어서 경기를 이어 갈 수 없으면   실격  . 예비 공은 꼭 챙기세요.
+  분실구로 처리하고   한 번이라도 친 뒤에   원래 공을 찾았다면, 그 공은   그대로 분실구  예요(2벌타 유지).
+  ob가 난 공을 잃어버린 경우도 분실구로 2벌타.
+  찾느라 3분을 넘기거나 앞 조와 2홀 이상 벌어지면 지연이에요 →   scorecard 스코어카드와 경기 진행  .
+"><a href="lost-ball.html"><span class="n">문제 2</span><b>분실구 — 찾는 시간 3분, 2벌타</b><small>공을 찾는 시간은 3분. 못 찾으면 2벌타, 없어졌다고 보는 지점에서 2클럽 처치. 분실 처리 후 친 뒤 찾아도 분실구.</small></a></li><li data-s="ob 판정 — 선에 걸치면 ob가 아니다 멈춘 공을 바로 위에서 내려다봐 ob 선(두 말뚝의 바깥 연장선)을 완전히 벗어나야 ob. 애매하면 동반자 모두의 확인.    한 줄로
+멈춘 공을   바로 위에서 내려다봤을 때   ob 선(또는 두 ob 말뚝의 바깥 연장선)을   완전히 벗어나야   ob예요. 조금이라도 걸치면 ob가 아니에요.
+
+   애매할 때
+  본인이 먼저 판단하고   동반자 모두의 확인  을 받아요. 의견이 갈리면 심판이 정해요.
+  확인 없이 그냥 치면   ob로 봐요  . 실제로 밖이었다면 처치 위반   2벌타가 더   붙어요.
+
+   그린 주변
+  ob 선과 ob 말뚝이 함께 있으면   선이 우선  이에요.
+
+   티잉 그라운드 뒤
+  티샷이 장애물에 맞고 티잉 그라운드   뒤에   멈추면 ob예요 →   tee fall 티에서 떨어진 공  .
+
+   ob가 나면
+    2벌타  , 그리고 정해진 자리에 놓고 칩니다 →   ob relief ob 처치  .
+"><a href="ob-judge.html"><span class="n">문제 4</span><b>OB 판정 — 선에 걸치면 OB가 아니다</b><small>멈춘 공을 바로 위에서 내려다봐 OB 선(두 말뚝의 바깥 연장선)을 완전히 벗어나야 OB. 애매하면 동반자 모두의 확인.</small></a></li><li data-s="ob 처치 — 나간 지점에서 2클럽, 홀컵에 가깝지 않게 ob는 2벌타. 벗어난 지점에서 깃대를 보고 서서 좌우 2클럽 이내 뒤쪽 반원에 놓는다. 놓을 곳이 없으면 ob 티.    한 줄로
+ob는   2벌타  . 공이 벗어났다고 보는 지점에서   깃대를 보고 서서 양팔을 벌리고, 좌우 2클럽 이내의 뒤쪽 반원  (홀컵에 가까워지지 않는 쪽)에 공을 놓고 칩니다 →   two club 2클럽 처치  .
+
+   특별한 경우
+    놓을 곳이 없을 때  (그린 주변 · 워터 해저드 옆) → 대회가 마련한   ob 티  (별도 표식)에서 칠 수 있어요.
+    그린 주변 ob 말뚝 홀   → 첫째·둘째 말뚝 연장선 기준으로 벗어난 지점에서 처치하고, 깃대를 향해 바로 공략해도 돼요.
+    도그레그 홀의 빨간 ob 말뚝   → 말뚝   안쪽(페어웨이)  으로 쳐야 해요(2024년 신설).
+
+   2벌타가 더 붙는 경우
+  홀컵 쪽으로 가깝게, 또는 2클럽을 넘게 놓음.
+  ob인지 확인받지 않고 임의로 침 →   ob judge ob 판정  .
+  ob 말뚝이나 선을   빼고   침.
+  규칙대로 처치하지 않고 다음 샷을 함.
+"><a href="ob-relief.html"><span class="n">문제 3</span><b>OB 처치 — 나간 지점에서 2클럽, 홀컵에 가깝지 않게</b><small>OB는 2벌타. 벗어난 지점에서 깃대를 보고 서서 좌우 2클럽 이내 뒤쪽 반원에 놓는다. 놓을 곳이 없으면 OB 티.</small></a></li><li data-s="언플레이어블 — 스스로 선언, 2벌타 칠 수 없는 곳에 공이 있으면 경기자가 스스로 언플레이어블을 선언하고 2벌타, 공이 있던 지점에서 2클럽 처치.    한 줄로
+나무 뿌리 사이처럼   도저히 칠 수 없으면  , 경기자가   스스로 언플레이어블을 선언  하고   2벌타  를 받아요.
+
+   처치
+  공이 멈춰 있던 지점에서 깃대를 보고 서서, 좌우   2클럽 이내 뒤쪽 반원  에 놓고 칩니다 →   two club 2클럽 처치  .
+  2클럽 안에 칠 곳이 없으면   추가 벌타 없이   이전 샷을 한 쪽으로 물러나 칠 수 있는 곳에 놓아요.
+
+   2벌타가 더 붙는 경우
+  선언하지 않고 공을 그냥   집어 올림  .
+  홀컵 쪽으로 가깝게, 2클럽을 넘게 놓음.
+  움직일 수 없는 장애물 때문에 칠 수 없는데 선언 없이 그냥 친 경우도 벌타예요.
+"><a href="unplayable.html"><span class="n">문제 1</span><b>언플레이어블 — 스스로 선언, 2벌타</b><small>칠 수 없는 곳에 공이 있으면 경기자가 스스로 언플레이어블을 선언하고 2벌타, 공이 있던 지점에서 2클럽 처치.</small></a></li></ul></section>
+<div class="row"><a class="big primary" href="quiz.html">전체 문제은행 풀기 (33문제)</a><a class="big" href="https://www.youtube.com/@parkgolfhansu" target="_blank" rel="noopener">▶ 상황을 3D 영상으로 — 유튜브</a></div>
 <script>
-const BANK = {"updated": "2026-11-27", "topics": [{"id": "ob", "name": "OB · 분실구 · 언플레이어블"}, {"id": "tee", "name": "티잉 그라운드 · 순서"}], "questions": [{"id": "ob01", "topic": "ob", "status": "ok", "fig": "ob_line", "q": "공이 OB 선 위에 반쯤 걸쳐서 멈췄어요. OB일까요?", "choices": ["OB 아님 — 그대로 친다", "OB — 2벌타", "동반자와 상의해서 정한다"], "answer": 0, "why": "멈춘 공을 바로 위에서 내려다봤을 때 선을 완전히 벗어나야 OB예요. 조금이라도 걸쳐 있으면 OB가 아닙니다.", "ref": "제23조 3항"}, {"id": "ob02", "topic": "ob", "status": "ok", "fig": "ob_line", "q": "공이 OB 선 밖으로 완전히 나갔어요. 벌타는?", "choices": ["1벌타", "2벌타", "벌타 없음, 다시 친다"], "answer": 1, "why": "파크골프의 벌타는 모두 2타예요. 1벌타는 없습니다.", "ref": "제8조 · 제23조"}, {"id": "ob03", "topic": "ob", "status": "ok", "fig": "ob_relief", "q": "OB가 났어요. 공은 어디에 놓고 치나요?", "choices": ["원래 쳤던 자리에서 다시", "나간 지점에서 2클럽 안, 홀컵에 가깝지 않은 쪽", "나간 지점에서 홀컵 쪽으로 2클럽 안"], "answer": 1, "why": "벗어났다고 보는 지점에서 깃대를 보고 서서 양팔을 벌리고, 좌우 2클럽 안에서 홀컵에 가깝지 않은 곳에 놓습니다.", "ref": "제23조 5항"}, {"id": "ob04", "topic": "ob", "status": "ok", "fig": "ob_relief", "q": "OB 처치를 하면서 공을 홀컵 쪽으로 2클럽 넘게 옮겨 놓고 쳤어요.", "choices": ["괜찮다", "2벌타가 더 붙는다", "실격"], "answer": 1, "why": "홀컵에 가깝게 2클럽 넘게 놓으면 처치 위반으로 2벌타가 추가됩니다.", "ref": "제23조 8항 · 벌타표 12-가"}, {"id": "ob05", "topic": "ob", "status": "ok", "q": "OB인지 애매했는데, 동반자에게 확인받지 않고 그냥 쳤어요.", "choices": ["본인 판단이 우선이라 괜찮다", "OB로 본다 — 밖이었다면 2벌타 추가", "다시 치면 된다"], "answer": 1, "why": "애매하면 본인이 먼저 판단하고 동반자 모두의 확인을 받아야 해요. 확인 없이 치면 OB로 간주하고, 실제로 밖이었다면 처치 위반 2벌타가 더 붙습니다.", "ref": "제23조 3항 · 벌타표 12-나"}, {"id": "ob06", "topic": "ob", "status": "ok", "q": "그린 주변에 OB 선과 OB 말뚝이 같이 있어요. 무엇을 기준으로 OB를 볼까요?", "choices": ["OB 선", "OB 말뚝", "공에 더 가까운 쪽"], "answer": 0, "why": "선과 말뚝이 함께 있으면 OB 선이 우선입니다.", "ref": "제23조 4항"}, {"id": "ob07", "topic": "ob", "status": "ok", "q": "그린 옆에서 OB가 났는데, 규칙대로 공을 놓을 자리가 없어요.", "choices": ["원래 쳤던 자리로 돌아간다", "OB 티(별도 표식)에서 친다", "그린 위에 놓는다"], "answer": 1, "why": "놓을 지점이 없으면 대회 측이 마련한 별도 표식(OB 티)에서 칠 수 있어요.", "ref": "제23조 5항 · 제25조"}, {"id": "ob08", "topic": "ob", "status": "ok", "q": "티샷이 장애물에 맞고 튀어서 티잉 그라운드 뒤쪽에 멈췄어요.", "choices": ["그 자리에서 친다", "OB — 뒤 경계선을 벗어난 지점에서 처치", "벌타 없이 티샷 다시"], "answer": 1, "why": "티샷한 공이 티잉 그라운드 뒤에 멈추면 OB로 판정해요. 뒤 경계선을 벗어난 지점에서 깃대를 보고 2클럽 안에 놓고 칩니다.", "ref": "제15-2조 5항 · 벌타표 3-사"}, {"id": "ob10", "topic": "ob", "status": "ok", "q": "공이 숲으로 들어갔어요. 공을 찾는 데 쓸 수 있는 시간은?", "choices": ["1분", "3분", "5분"], "answer": 1, "why": "분실구를 찾는 시간은 3분 안이에요. 예비공이 없어 경기를 못 이어 가면 실격입니다.", "ref": "제23조 1항"}, {"id": "ob11", "topic": "ob", "status": "ok", "q": "공을 못 찾아 분실구로 처리하고 친 뒤에, 원래 공을 찾았어요.", "choices": ["원래 공으로 바꾸고 벌타 취소", "그래도 분실구 — 2벌타 그대로", "두 공 중 좋은 쪽을 고른다"], "answer": 1, "why": "분실구로 처리하고 스트로크를 했다면, 나중에 공을 찾아도 분실구로 처리합니다.", "ref": "제23조 2항"}, {"id": "ob12", "topic": "ob", "status": "ok", "q": "공이 나무 뿌리 사이에 끼어 도저히 칠 수가 없어요.", "choices": ["벌타 없이 옆으로 빼서 친다", "언플레이어블 선언 — 2벌타, 2클럽 안 깃대에 가깝지 않게", "동반자가 대신 빼 준다"], "answer": 1, "why": "칠 수 없으면 스스로 언플레이어블을 선언하고 2벌타를 받아요. 2클럽 안에 칠 곳이 없으면 추가 벌타 없이 이전 샷 쪽으로 물러나 칩니다.", "ref": "제24조 · 벌타표 13"}, {"id": "tee01", "topic": "tee", "status": "ok", "q": "티 없이 공을 잔디 위에 놓고 티샷을 했어요.", "choices": ["괜찮다", "2벌타", "1타 가산"], "answer": 1, "why": "홀마다 티샷은 티 위에 공을 올려놓고 해야 해요. 어기면 2벌타입니다.", "ref": "제15-1조 1·5항 · 벌타표 3-마"}, {"id": "tee02", "topic": "tee", "status": "ok", "fig": "tee_foot", "q": "티샷할 때 한쪽 발끝이 티잉 그라운드 선 밖으로 조금 나갔어요.", "choices": ["발끝 정도는 괜찮다", "2벌타", "다시 친다"], "answer": 1, "why": "발이 일부분이라도 티잉 그라운드 밖으로 벗어나 치면 2벌타예요.", "ref": "제15-1조 3·5항 · 벌타표 3-가"}, {"id": "tee03", "topic": "tee", "status": "ok", "q": "방향을 잡으려고 공 앞에 작은 표시물을 놓고 티샷을 했어요.", "choices": ["괜찮다", "2벌타", "매너 위반(벌타 없음)"], "answer": 1, "why": "방향 표시물을 공 앞에 놓고 티샷하면 2벌타예요. 눈으로 중간 목표를 정해 보는 것은 괜찮습니다.", "ref": "제15-1조 4·5항 · 벌타표 3-바"}, {"id": "tee04", "topic": "tee", "status": "ok", "q": "어드레스하다가 클럽이 공에 살짝 닿아 공이 티에서 떨어졌어요.", "choices": ["1타로 센다", "벌타 없이 다시 올리고 친다", "2벌타"], "answer": 1, "why": "치려는 동작이 아니었는데 클럽이 닿아 떨어진 것이면 타수에 넣지 않고 다시 티샷합니다.", "ref": "제15-1조 6항 · 제15-2조 1항"}, {"id": "tee05", "topic": "tee", "status": "ok", "q": "티샷을 했는데 헤드에 살짝 스치기만 해서 공이 티에서 툭 떨어졌어요.", "choices": ["벌타 없이 다시", "1타로 센다", "2벌타"], "answer": 1, "why": "티샷을 했는데 헤드에 살짝 맞거나 바람 때문에 떨어진 경우는 친 것(스트로크)으로 봅니다.", "ref": "제15-2조 3항 · 벌타표 3-라"}, {"id": "tee06", "topic": "tee", "status": "ok", "q": "티샷 전에 연습 스윙을 하다가 공을 맞혀 버렸어요.", "choices": ["벌타 없이 다시 올린다", "친 것으로 센다 — 멈춘 곳에서 다음 샷", "2벌타 후 다시 티샷"], "answer": 1, "why": "연습 스윙에 공이 맞으면 스트로크한 것으로 보고, 공이 멈춘 곳에서 이어서 칩니다.", "ref": "제15-2조 4항 · 벌타표 3-나"}, {"id": "tee07", "topic": "tee", "status": "ok", "q": "티샷 전에 연습 스윙을 두 번 했어요.", "choices": ["2벌타", "매너 위반 — 타수는 그대로", "괜찮다"], "answer": 1, "why": "연습 스윙은 필요할 때 1회만 해요. 2회 이상은 벌타가 아니라 매너 위반입니다.", "ref": "제15-2조 4항 · 벌타표 3-아"}, {"id": "tee08", "topic": "tee", "status": "ok", "q": "티샷에서 헛스윙을 해서 공을 아예 못 맞혔어요.", "choices": ["1타로 센다", "친 것으로 안 센다 — 대신 매너 위반", "2벌타"], "answer": 1, "why": "공을 못 맞힌 티샷은 스트로크로 세지 않아요. 대신 매너 위반입니다. 일반 골프(헛스윙도 1타)와 달라요.", "ref": "제15-1조 7항 · 벌타표 2-가"}, {"id": "tee09", "topic": "tee", "status": "ok", "q": "티샷이 짧아서 공이 티잉 그라운드 안에 멈췄어요.", "choices": ["티에 다시 올려 친다", "그 자리에서 이어서 세컨드 샷", "1벌타 후 다시"], "answer": 1, "why": "티샷한 공이 티잉 그라운드에 놓이면 그대로 이어서 세컨드 샷을 합니다.", "ref": "제15-2조 2항"}, {"id": "tee10", "topic": "tee", "status": "ok", "q": "경기 당일, 시작 전에 코스 안에서 공을 몇 개 쳐 보며 연습했어요.", "choices": ["괜찮다", "2벌타", "실격"], "answer": 2, "why": "경기 당일 코스 안에서 공을 치는 연습은 안 돼요. 어기면 실격입니다(공을 치지 않는 빈 스윙은 별개).", "ref": "제13조"}, {"id": "tee11", "topic": "tee", "status": "ok", "q": "두 번째 홀, 티샷은 누가 먼저 치나요?", "choices": ["나이가 많은 사람", "앞 홀 타수가 가장 적은 사람", "첫 홀과 같은 순서"], "answer": 1, "why": "다음 홀부터는 앞 홀 최저타수인 사람이 「오너」가 되어 먼저 쳐요. 같으면 그 이전 홀 타수로 가립니다.", "ref": "제14조 1항"}, {"id": "tee12", "topic": "tee", "status": "ok", "q": "티샷이 끝났어요. 두 번째 샷은 누가 먼저 치나요?", "choices": ["티샷 순서 그대로", "깃대에서 가장 먼 공", "깃대에 가장 가까운 공"], "answer": 1, "why": "티샷 다음부터는 깃대에서 가장 먼 공을 가진 사람이 먼저 쳐요. 개인전에서 순서를 어기면 에티켓 위반(무벌타)입니다.", "ref": "제14조 2·3항"}]};
-const FIGS = {"ob_line": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgMzgwIiBmb250LWZhbWlseT0iLWFwcGxlLXN5c3RlbSwgJ0FwcGxlIFNEIEdvdGhpYyBOZW8nLCAnTm90byBTYW5zIEtSJywgc2Fucy1zZXJpZiI+CiAgPHRpdGxlPk9CIOyEoOyXkCDqsbjsuZwg6rO16rO8IOyZhOyghO2eiCDrgpjqsIQg6rO1IOKAlCDsnITsl5DshJwg64K066Ck64uk67O4IOq3uOumvDwvdGl0bGU+CiAgPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSIzODAiIGZpbGw9IiM3ZmIwNjkiLz4KICA8cmVjdCB4PSIzODAiIHdpZHRoPSIyNjAiIGhlaWdodD0iMzgwIiBmaWxsPSIjNWE4ZjRhIi8+CiAgPHRleHQgeD0iMTkwIiB5PSI0MCIgZm9udC1zaXplPSIyMiIgZmlsbD0iIzE0MzIxYSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9IjcwMCI+7L2U7IqkIOyViDwvdGV4dD4KICA8dGV4dCB4PSI1MTAiIHk9IjQwIiBmb250LXNpemU9IjIyIiBmaWxsPSIjZWFmNGU0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iNzAwIj5PQiDqtazsl608L3RleHQ+CiAgPGxpbmUgeDE9IjM4MCIgeTE9IjAiIHgyPSIzODAiIHkyPSIzODAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI4Ii8+CiAgPGxpbmUgeDE9IjM4MCIgeTE9IjAiIHgyPSIzODAiIHkyPSIzODAiIHN0cm9rZT0iI2Q2NDU0MSIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtZGFzaGFycmF5PSIxOCAxNCIvPgogIDwhLS0g6rO1IDE6IOqxuOy5qCAtLT4KICA8Zz4KICAgIDxjaXJjbGUgcj0iMTYiIGN5PSIxMzUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIj4KICAgICAgPGFuaW1hdGUgYXR0cmlidXRlTmFtZT0iY3giIHZhbHVlcz0iMTIwOzM4MDszODAiIGtleVRpbWVzPSIwOzAuMzU7MSIgZHVyPSI3cyIgcmVwZWF0Q291bnQ9ImluZGVmaW5pdGUiLz4KICAgIDwvY2lyY2xlPgogICAgPGcgb3BhY2l0eT0iMCI+CiAgICAgIDxhbmltYXRlIGF0dHJpYnV0ZU5hbWU9Im9wYWNpdHkiIHZhbHVlcz0iMDswOzE7MSIga2V5VGltZXM9IjA7MC4zODswLjQ1OzEiIGR1cj0iN3MiIHJlcGVhdENvdW50PSJpbmRlZmluaXRlIi8+CiAgICAgIDxyZWN0IHg9IjEzMCIgeT0iMTYwIiB3aWR0aD0iMjMwIiBoZWlnaHQ9IjQ0IiByeD0iMTAiIGZpbGw9IiMxZjZmM2YiLz4KICAgICAgPHRleHQgeD0iMjQ1IiB5PSIxOTAiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSI3MDAiPuqxuOy5qCDihpIgT0Ig7JWE64uYPC90ZXh0PgogICAgPC9nPgogIDwvZz4KICA8IS0tIOqztSAyOiDsmYTsoITtnogg64KY6rCQIC0tPgogIDxnPgogICAgPGNpcmNsZSByPSIxNiIgY3k9IjI3NSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiPgogICAgICA8YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJjeCIgdmFsdWVzPSIxMjA7MTIwOzQ0MDs0NDAiIGtleVRpbWVzPSIwOzAuNDU7MC43NTsxIiBkdXI9IjdzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIvPgogICAgPC9jaXJjbGU+CiAgICA8ZyBvcGFjaXR5PSIwIj4KICAgICAgPGFuaW1hdGUgYXR0cmlidXRlTmFtZT0ib3BhY2l0eSIgdmFsdWVzPSIwOzA7MTsxIiBrZXlUaW1lcz0iMDswLjc4OzAuODQ7MSIgZHVyPSI3cyIgcmVwZWF0Q291bnQ9ImluZGVmaW5pdGUiLz4KICAgICAgPHJlY3QgeD0iNDAwIiB5PSIzMDAiIHdpZHRoPSIyMjAiIGhlaWdodD0iNDQiIHJ4PSIxMCIgZmlsbD0iI2IzMjYxZSIvPgogICAgICA8dGV4dCB4PSI1MTAiIHk9IjMzMCIgZm9udC1zaXplPSIyMiIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9IjcwMCI+7JmE7KCE7Z6IIOuwliDihpIgT0I8L3RleHQ+CiAgICA8L2c+CiAgPC9nPgogIDxyZWN0IHk9IjM0NCIgd2lkdGg9IjY0MCIgaGVpZ2h0PSIzNiIgZmlsbD0iIzE0MzIxYSIgb3BhY2l0eT0iMC44NSIvPgogIDx0ZXh0IHg9IjMyMCIgeT0iMzY4IiBmb250LXNpemU9IjE2IiBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7qs7Ug67CU66GcIOychOyXkOyEnCDrgrTroKTri6TrtJAg7ISg7J2EIOyZhOyghO2eiCDrspfslrTrgpjslbwgT0IgKOygnDIz7KGwIDPtla0pPC90ZXh0Pgo8L3N2Zz4K", "ob_relief": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgMzgwIiBmb250LWZhbWlseT0iLWFwcGxlLXN5c3RlbSwgJ0FwcGxlIFNEIEdvdGhpYyBOZW8nLCAnTm90byBTYW5zIEtSJywgc2Fucy1zZXJpZiI+CiAgPHRpdGxlPk9CIOyymOy5mCDigJQg64KY6rCEIOyngOygkOyXkOyEnCDsoozsmrAgMu2BtOufvSDslYgsIO2ZgOy7teyXkCDqsIDquZ3sp4Ag7JWK6rKMPC90aXRsZT4KICA8cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjM4MCIgZmlsbD0iIzdmYjA2OSIvPgogIDxyZWN0IHg9IjAiIHk9IjMwMCIgd2lkdGg9IjY0MCIgaGVpZ2h0PSI4MCIgZmlsbD0iIzVhOGY0YSIvPgogIDxsaW5lIHgxPSIwIiB5MT0iMzAwIiB4Mj0iNjQwIiB5Mj0iMzAwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNyIvPgogIDxsaW5lIHgxPSIwIiB5MT0iMzAwIiB4Mj0iNjQwIiB5Mj0iMzAwIiBzdHJva2U9IiNkNjQ1NDEiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWRhc2hhcnJheT0iMTggMTQiLz4KICA8dGV4dCB4PSI1NjAiIHk9IjM0NSIgZm9udC1zaXplPSIxOCIgZmlsbD0iI2VhZjRlNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9IjcwMCI+T0Ig6rWs7JetPC90ZXh0PgogIDwhLS0g6rmD64yAIC0tPgogIDxjaXJjbGUgY3g9IjMyMCIgY3k9IjQwIiByPSIxMSIgZmlsbD0iIzIyMiIvPgogIDxsaW5lIHgxPSIzMjAiIHkxPSI0MCIgeDI9IjMyMCIgeTI9IjQiIHN0cm9rZT0iI2VlZSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHBhdGggZD0iTTMyMCA0IEwzNDYgMTIgTDMyMCAyMCBaIiBmaWxsPSIjZDY0NTQxIi8+CiAgPCEtLSDrgpjqsIQg7KeA7KCQIC0tPgogIDxnIHN0cm9rZT0iI2IzMjYxZSIgc3Ryb2tlLXdpZHRoPSI1Ij48bGluZSB4MT0iMzA4IiB5MT0iMjg4IiB4Mj0iMzMyIiB5Mj0iMzEyIi8+PGxpbmUgeDE9IjMzMiIgeTE9IjI4OCIgeDI9IjMwOCIgeTI9IjMxMiIvPjwvZz4KICA8dGV4dCB4PSIzMjAiIHk9IjM2OCIgZm9udC1zaXplPSIxNyIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+64KY6rCEIOyngOygkDwvdGV4dD4KICA8IS0tIOq5g+uMgCDrs7TripQg7ISgIC0tPgogIDxsaW5lIHgxPSIzMjAiIHkxPSIyOTAiIHgyPSIzMjAiIHkyPSI1NSIgc3Ryb2tlPSIjMTQzMjFhIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjYgOCIgb3BhY2l0eT0iMCI+CiAgICA8YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJvcGFjaXR5IiB2YWx1ZXM9IjA7MTsxIiBrZXlUaW1lcz0iMDswLjE1OzEiIGR1cj0iOHMiIHJlcGVhdENvdW50PSJpbmRlZmluaXRlIi8+CiAgPC9saW5lPgogIDwhLS0g7JaR7YyUID0g7KKM7JqwIDLtgbTrn70gLS0+CiAgPGcgb3BhY2l0eT0iMCI+CiAgICA8YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJvcGFjaXR5IiB2YWx1ZXM9IjA7MDsxOzEiIGtleVRpbWVzPSIwOzAuMjswLjM7MSIgZHVyPSI4cyIgcmVwZWF0Q291bnQ9ImluZGVmaW5pdGUiLz4KICAgIDxsaW5lIHgxPSIxNzAiIHkxPSIyOTAiIHgyPSI0NzAiIHkyPSIyOTAiIHN0cm9rZT0iIzE0MzIxYSIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgICA8dGV4dCB4PSIyNDUiIHk9IjI4MCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE0MzIxYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Mu2BtOufvTwvdGV4dD4KICAgIDx0ZXh0IHg9IjM5NSIgeT0iMjgwIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTQzMjFhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4y7YG065+9PC90ZXh0PgogIDwvZz4KICA8IS0tIOuGk+ydhCDsiJgg7J6I64qUIOqzszog64KY6rCEIOyngOygkCDquLDspIAg67CY7JuQIOykkSDtmYDsu7Xrs7Tri6Qg66mA6rGw64KYIOqwmeydgCDsqr0gLS0+CiAgPGcgb3BhY2l0eT0iMCI+CiAgICA8YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJvcGFjaXR5IiB2YWx1ZXM9IjA7MDsxOzEiIGtleVRpbWVzPSIwOzAuNDswLjU7MSIgZHVyPSI4cyIgcmVwZWF0Q291bnQ9ImluZGVmaW5pdGUiLz4KICAgIDxwYXRoIGQ9Ik0xNzAgMjkwIEExNTAgMTUwIDAgMCAxIDQ3MCAyOTAgWiIgZmlsbD0iI2IzMjYxZSIgb3BhY2l0eT0iMC4yNSIvPgogICAgPHRleHQgeD0iMzIwIiB5PSIyMDAiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiM3YTE3MTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSI3MDAiPu2ZgOy7teyXkCDqsIDquYzsm4zsp4DripQg7Kq9IOKAlCDslYgg65CoPC90ZXh0PgogICAgPHJlY3QgeD0iMTcwIiB5PSIyODYiIHdpZHRoPSIzMDAiIGhlaWdodD0iMTAiIGZpbGw9IiMxZjZmM2YiLz4KICA8L2c+CiAgPGcgb3BhY2l0eT0iMCI+CiAgICA8YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJvcGFjaXR5IiB2YWx1ZXM9IjA7MDsxOzEiIGtleVRpbWVzPSIwOzAuNjU7MC43NTsxIiBkdXI9IjhzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIvPgogICAgPGxpbmUgeDE9IjE0NSIgeTE9IjExMCIgeDI9IjE5NiIgeTI9IjI3MiIgc3Ryb2tlPSIjMWY2ZjNmIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgIDxjaXJjbGUgY3g9IjIwMCIgY3k9IjI4NCIgcj0iMTEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8cmVjdCB4PSIyMCIgeT0iNzAiIHdpZHRoPSIyNTAiIGhlaWdodD0iNDAiIHJ4PSIxMCIgZmlsbD0iIzFmNmYzZiIvPgogICAgPHRleHQgeD0iMTQ1IiB5PSI5NyIgZm9udC1zaXplPSIxOCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9IjcwMCI+7KKM7JqwIDLtgbTrn70g7JWILCDqsIDquZ3sp4Ag7JWK6rKMPC90ZXh0PgogIDwvZz4KPC9zdmc+Cg==", "tee_foot": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgMzgwIiBmb250LWZhbWlseT0iLWFwcGxlLXN5c3RlbSwgJ0FwcGxlIFNEIEdvdGhpYyBOZW8nLCAnTm90byBTYW5zIEtSJywgc2Fucy1zZXJpZiI+CiAgPHRpdGxlPu2LsOyeiSDqt7jrnbzsmrTrk5wg67CW7Jy866GcIOuCmOqwhCDrsJwg4oCUIDLrsoztg4A8L3RpdGxlPgogIDxyZWN0IHdpZHRoPSI2NDAiIGhlaWdodD0iMzgwIiBmaWxsPSIjN2ZiMDY5Ii8+CiAgPHJlY3QgeD0iMTQwIiB5PSI3MCIgd2lkdGg9IjM2MCIgaGVpZ2h0PSIyMzAiIGZpbGw9IiM5Y2M3OGEiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI2Ii8+CiAgPHRleHQgeD0iMzIwIiB5PSI1NSIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzE0MzIxYSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9IjcwMCI+7Yuw7J6JIOq3uOudvOyatOuTnDwvdGV4dD4KICA8Y2lyY2xlIGN4PSIzMjAiIGN5PSIxODUiIHI9IjEzIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0g7Jm867CcKOyViCkgLS0+CiAgPGVsbGlwc2UgY3g9IjI3MCIgY3k9IjIzMCIgcng9IjE2IiByeT0iMzQiIGZpbGw9IiMzYjNiM2IiLz4KICA8IS0tIOyYpOuluOuwnDog7JWIIOKGkiDrsJbsnLzroZwg66+464GE65+s7KeQIC0tPgogIDxlbGxpcHNlIHJ4PSIxNiIgcnk9IjM0IiBjeT0iMjMwIiBmaWxsPSIjM2IzYjNiIj4KICAgIDxhbmltYXRlIGF0dHJpYnV0ZU5hbWU9ImN4IiB2YWx1ZXM9IjM3MDszNzA7MzcwIiBkdXI9IjZzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIvPgogICAgPGFuaW1hdGUgYXR0cmlidXRlTmFtZT0iY3kiIHZhbHVlcz0iMjMwOzIzMDsyOTA7MjkwIiBrZXlUaW1lcz0iMDswLjM7MC41OzEiIGR1cj0iNnMiIHJlcGVhdENvdW50PSJpbmRlZmluaXRlIi8+CiAgICA8YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJmaWxsIiB2YWx1ZXM9IiMzYjNiM2I7IzNiM2IzYjsjYjMyNjFlOyNiMzI2MWUiIGtleVRpbWVzPSIwOzAuNDU7MC41OzEiIGR1cj0iNnMiIHJlcGVhdENvdW50PSJpbmRlZmluaXRlIi8+CiAgPC9lbGxpcHNlPgogIDxnIG9wYWNpdHk9IjAiPgogICAgPGFuaW1hdGUgYXR0cmlidXRlTmFtZT0ib3BhY2l0eSIgdmFsdWVzPSIwOzA7MTsxIiBrZXlUaW1lcz0iMDswLjU7MC41ODsxIiBkdXI9IjZzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIvPgogICAgPHJlY3QgeD0iMzkwIiB5PSIzMjAiIHdpZHRoPSIyMzAiIGhlaWdodD0iNDQiIHJ4PSIxMCIgZmlsbD0iI2IzMjYxZSIvPgogICAgPHRleHQgeD0iNTA1IiB5PSIzNTAiIGZvbnQtc2l6ZT0iMjEiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSI3MDAiPuuwnOuBneunjCDrgpjqsIDrj4QgMuuyjO2DgDwvdGV4dD4KICA8L2c+Cjwvc3ZnPgo="};
-const YT = "https://www.youtube.com/@parkgolfhansu";
-const app = document.getElementById('app');
-document.getElementById('upd').textContent = BANK.updated;
-const KEY = 'pg-rules-wrong-v1';
-const loadWrong = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } };
-const saveWrong = ids => { try { localStorage.setItem(KEY, JSON.stringify(ids)); } catch (e) {} };
-const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const NO = ['①','②','③','④'];
-let run = null;
-
-function home() {
-  const wrong = loadWrong();
-  const byTopic = t => BANK.questions.filter(q => q.topic === t.id);
-  app.innerHTML = `
-    <section class="card">
-      <p style="margin-top:0">풀고 싶은 묶음을 고르세요. 한 문제씩 풀면 바로 정답과 이유가 나와요.</p>
-      <div class="topics">
-        ${BANK.topics.map(t => `<button class="big" data-t="${t.id}">${esc(t.name)}<small>${byTopic(t).length}문제</small></button>`).join('')}
-        <button class="big" data-t="*">전체 섞어서 풀기<small>${BANK.questions.length}문제</small></button>
-        ${wrong.length ? `<button class="big primary" data-t="wrong">틀린 문제만 다시 (${wrong.length})</button>` : ''}
-      </div>
-    </section>
-    <a class="big yt" href="${YT}" target="_blank" rel="noopener">▶ 상황을 3D 영상으로 보기 — 유튜브 「파크골프 한 수」</a>`;
-  app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => start(b.dataset.t));
-}
-
-function start(t) {
-  let qs = t === '*' ? shuffle(BANK.questions.slice())
-         : t === 'wrong' ? BANK.questions.filter(q => loadWrong().includes(q.id))
-         : BANK.questions.filter(q => q.topic === t);
-  run = { qs, i: 0, right: 0, missed: [] };
-  show();
-}
-
-function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-
-function show() {
-  const { qs, i } = run;
-  if (i >= qs.length) return done();
-  const q = qs[i];
-  app.innerHTML = `
-    <section class="card" aria-live="polite">
-      <div class="meta"><span>${i + 1} / ${qs.length}</span><span>맞힌 문제 ${run.right}</span></div>
-      <div class="progress"><i style="width:${(i / qs.length) * 100}%"></i></div>
-      <p class="q">${esc(q.q)}</p>
-      <div class="choices">
-        ${q.choices.map((c, k) => `<button class="big choice" data-k="${k}"><span class="no">${NO[k]}</span><span>${esc(c)}</span></button>`).join('')}
-      </div>
-      <div id="fb"></div>
-    </section>`;
-  app.querySelectorAll('.choice').forEach(b => b.onclick = () => answer(q, +b.dataset.k));
-  window.scrollTo({ top: 0 });
-}
-
-function answer(q, k) {
-  const ok = k === q.answer;
-  const wrong = new Set(loadWrong());
-  if (ok) { run.right++; wrong.delete(q.id); } else { run.missed.push(q); wrong.add(q.id); }
-  saveWrong([...wrong]);
-  app.querySelectorAll('.choice').forEach(b => {
-    const kk = +b.dataset.k; b.disabled = true;
-    if (kk === q.answer) b.classList.add('right'); else if (kk === k) b.classList.add('wrong');
-  });
-  const fig = q.fig && FIGS[q.fig] ? `<figure><img src="${FIGS[q.fig]}" alt="${esc(q.q)} — 설명 그림"></figure>` : '';
-  const last = run.i + 1 >= run.qs.length;
-  document.getElementById('fb').innerHTML = `
-    <p class="verdict ${ok ? 'ok' : 'no'}">${ok ? '정답이에요!' : `아쉬워요 — 정답은 ${NO[q.answer]}`}</p>
-    <p class="why">${esc(q.why)}</p>
-    <p class="ref">근거: 경기규칙 ${esc(q.ref)}</p>
-    ${fig}
-    <div class="row" style="margin-top:14px"><button class="big primary" id="next">${last ? '결과 보기' : '다음 문제'}</button></div>`;
-  const nx = document.getElementById('next'); nx.onclick = () => { run.i++; show(); }; nx.focus();
-}
-
-function done() {
-  const { qs, right, missed } = run;
-  app.innerHTML = `
-    <section class="card">
-      <p style="margin:0">${qs.length}문제 중</p>
-      <p class="score">${right}개 정답</p>
-      ${missed.length ? `<p>틀린 문제</p><ul class="review">${missed.map(q => `<li>${esc(q.q)}<br><span class="ref">정답 ${NO[q.answer]} ${esc(q.choices[q.answer])} · ${esc(q.ref)}</span></li>`).join('')}</ul>` : '<p>모두 맞히셨어요. 동호회 단톡방에 공유해 보세요!</p>'}
-      <div class="row">
-        ${missed.length ? '<button class="big primary" id="again">틀린 문제만 다시</button>' : ''}
-        <button class="big" id="home">처음으로</button>
-      </div>
-    </section>
-    <a class="big yt" href="${YT}" target="_blank" rel="noopener">▶ 헷갈린 상황, 3D 영상으로 보기</a>`;
-  const a = document.getElementById('again'); if (a) a.onclick = () => start('wrong');
-  document.getElementById('home').onclick = home;
-}
-
-home();
+const q=document.getElementById('q'), li=[...document.querySelectorAll('.doclist li')];
+q.oninput=()=>{const w=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let n=0;
+li.forEach(e=>{const ok=w.every(x=>e.dataset.s.includes(x));e.style.display=ok?'':'none';if(ok)n++;});
+document.querySelectorAll('.group').forEach(g=>g.style.display=[...g.querySelectorAll('li')].some(e=>e.style.display!=='none')?'':'none');
+document.getElementById('empty').style.display=n?'none':'block';};
 </script>
-</body>
-</html>
+<footer><p>대한파크골프협회 「파크골프 경기규칙」(2024.02.05 개정)의 조항을 <strong>우리 말로 요약</strong>한 비공식 학습 위키예요. 원문은 협회 홈페이지 「정관·제규정」에 있고, 대회마다 로컬 룰이 다를 수 있어요. 자격 시험의 실제 출제 문제가 아닙니다.</p>
+<p>틀린 곳을 발견하시면 <a href="https://www.youtube.com/@parkgolfhansu" target="_blank" rel="noopener">유튜브 「파크골프 한 수」</a> 영상 댓글로 알려 주세요.</p></footer>
+</div></body></html>

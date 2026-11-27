@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <title>2클럽 처치 — 깃대를 보고 양팔을 벌린 좌우 2클럽 이내의 뒤쪽 반원 (제7조 3항)</title>
+  <defs><clipPath id="course"><polygon points="0,0 625,0 161,380 0,380"/></clipPath></defs>
+  <rect width="640" height="380" fill="#5a8f4a"/>
+  <polygon points="0,0 625,0 161,380 0,380" fill="#7fb069"/>
+  <line x1="625" y1="0" x2="161" y2="380" stroke="#fff" stroke-width="7"/>
+  <line x1="625" y1="0" x2="161" y2="380" stroke="#d64541" stroke-width="7" stroke-dasharray="18 14"/>
+  <text x="540" y="300" font-size="20" fill="#eaf4e4" text-anchor="middle" font-weight="700">OB 구역</text>
+  <!-- 깃대 -->
+  <circle cx="320" cy="44" r="10" fill="#222"/>
+  <line x1="320" y1="44" x2="320" y2="8" stroke="#eee" stroke-width="3"/>
+  <path d="M320 8 L346 16 L320 24 Z" fill="#d64541"/>
+  <!-- 기준점 -->
+  <g stroke="#b3261e" stroke-width="5"><line x1="308" y1="238" x2="332" y2="262"/><line x1="332" y1="238" x2="308" y2="262"/></g>
+  <text x="338" y="232" font-size="16" fill="#14321a" font-weight="700">나간 지점</text>
+  <!-- 1. 깃대 보기 -->
+  <line x1="320" y1="236" x2="320" y2="58" stroke="#14321a" stroke-width="2.5" stroke-dasharray="6 8" opacity="0">
+    <animate attributeName="opacity" values="0;1;1" keyTimes="0;0.1;1" dur="9s" repeatCount="indefinite"/>
+  </line>
+  <!-- 2. 양팔 = 지름 -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.15;0.22;1" dur="9s" repeatCount="indefinite"/>
+    <line x1="200" y1="250" x2="440" y2="250" stroke="#14321a" stroke-width="4"/>
+    <text x="255" y="272" font-size="16" fill="#14321a" text-anchor="middle">2클럽</text>
+    <text x="390" y="272" font-size="16" fill="#14321a" text-anchor="middle">2클럽</text>
+  </g>
+  <!-- 3. 앞쪽 반원: 안 됨 -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.32;0.4;1" dur="9s" repeatCount="indefinite"/>
+    <path d="M200 250 A120 120 0 0 1 440 250 Z" fill="#b3261e" opacity="0.22"/>
+    <rect x="196" y="164" width="248" height="28" rx="8" fill="#fbe7e5"/>
+    <text x="320" y="184" font-size="17" fill="#7a1712" text-anchor="middle" font-weight="700">앞쪽 — 홀컵에 가까워져 안 됨</text>
+  </g>
+  <!-- 4. 뒤쪽 반원: 여기 -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5;0.58;1" dur="9s" repeatCount="indefinite"/>
+    <path d="M200 250 A120 120 0 0 0 440 250 Z" fill="#1f6f3f" opacity="0.35" clip-path="url(#course)"/>
+    <path d="M200 250 A120 120 0 0 0 440 250" fill="none" stroke="#1f6f3f" stroke-width="3" clip-path="url(#course)"/>
+  </g>
+  <!-- 5. 공 놓기 -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.7;0.78;1" dur="9s" repeatCount="indefinite"/>
+    <circle cx="232" cy="292" r="11" fill="#fff" stroke="#222" stroke-width="2"/>
+    <rect x="16" y="322" width="250" height="42" rx="10" fill="#1f6f3f"/>
+    <text x="141" y="350" font-size="18" fill="#fff" text-anchor="middle" font-weight="700">뒤쪽 반원 안에 놓기</text>
+  </g>
+</svg>
