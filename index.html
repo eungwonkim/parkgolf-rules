@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>파크골프 경기규칙 문제은행 | 파크골프 한 수</title>
+<meta name="description" content="대한파크골프협회 경기규칙(2024.02.05 개정) 기준, 헷갈리는 상황을 그림으로 보고 푸는 무료 문제은행. 로그인 없이 바로 풀고 채점.">
+<style>
+  :root{
+    --bg:#f6f8f3; --card:#fff; --ink:#1c2a1f; --sub:#4c5d50; --line:#d9e2d3;
+    --green:#1f6f3f; --green-soft:#e3f1e6; --red:#b3261e; --red-soft:#fbe7e5; --accent:#f2c230;
+  }
+  *{box-sizing:border-box}
+  html{font-size:20px}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.55;word-break:keep-all}
+  .wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+  header h1{font-size:1.5rem;margin:.2rem 0 .3rem;line-height:1.3}
+  header p{margin:0;color:var(--sub);font-size:.9rem}
+  .brand{display:inline-block;background:var(--accent);color:#1c1c1c;font-weight:700;font-size:.8rem;padding:.15rem .7rem;border-radius:999px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:18px}
+  .topics{display:grid;gap:12px}
+  button{font:inherit;cursor:pointer}
+  .big{display:block;width:100%;text-align:left;font-size:1.05rem;padding:16px 18px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink);min-height:60px}
+  .big:hover{border-color:var(--green)}
+  .big small{display:block;color:var(--sub);font-size:.8rem}
+  .primary{background:var(--green);color:#fff;border-color:var(--green);text-align:center;font-weight:700}
+  .row{display:flex;gap:10px;flex-wrap:wrap}
+  .row .big{flex:1 1 200px;text-align:center}
+  .progress{height:10px;background:var(--line);border-radius:999px;overflow:hidden;margin:4px 0 14px}
+  .progress i{display:block;height:100%;background:var(--green);width:0}
+  .meta{display:flex;justify-content:space-between;color:var(--sub);font-size:.85rem}
+  .q{font-size:1.2rem;font-weight:700;margin:.3rem 0 1rem}
+  .choices{display:grid;gap:10px}
+  .choice{display:flex;gap:12px;align-items:flex-start}
+  .choice .no{flex:0 0 2rem;height:2rem;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:700}
+  .choice.right{border-color:var(--green);background:var(--green-soft)}
+  .choice.wrong{border-color:var(--red);background:var(--red-soft)}
+  .choice[disabled]{cursor:default}
+  .verdict{font-size:1.2rem;font-weight:800;margin:1rem 0 .4rem}
+  .verdict.ok{color:var(--green)} .verdict.no{color:var(--red)}
+  .why{margin:.2rem 0 .4rem}
+  .ref{color:var(--sub);font-size:.85rem}
+  figure{margin:14px 0 0}
+  figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#7fb069}
+  .score{font-size:2.4rem;font-weight:800;color:var(--green);margin:.2rem 0}
+  .review li{margin:.5rem 0}
+  footer{margin-top:28px;color:var(--sub);font-size:.8rem}
+  footer a{color:var(--green)}
+  a.yt{display:block;text-align:center;text-decoration:none;margin-top:12px}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="brand">파크골프 한 수</span>
+    <h1>파크골프 경기규칙 문제은행</h1>
+    <p>대한파크골프협회 경기규칙(2024.02.05 개정) 기준 · 로그인 없이 바로 풀고 채점돼요.</p>
+  </header>
+  <main id="app"></main>
+  <footer>
+    <p>이 문제은행은 경기규칙을 쉽게 익히도록 <strong>조항을 요약</strong>해 만든 비공식 학습 자료예요. 원문은 대한파크골프협회 홈페이지 「정관·제규정」에서 확인할 수 있고, 대회마다 로컬 룰이 다를 수 있어요. 자격 시험의 실제 출제 문제가 아닙니다.</p>
+    <p>틀린 내용을 발견하시면 유튜브 영상 댓글로 알려 주세요. · 마지막 수정 <span id="upd"></span></p>
+  </footer>
+</div>
+<script>
+const BANK = {"updated": "2026-11-27", "topics": [{"id": "ob", "name": "OB · 분실구 · 언플레이어블"}, {"id": "tee", "name": "티잉 그라운드 · 순서"}], "questions": [{"id": "ob01", "topic": "ob", "status": "ok", "fig": "ob_line", "q": "공이 OB 선 위에 반쯤 걸쳐서 멈췄어요. OB일까요?", "choices": ["OB 아님 — 그대로 친다", "OB — 2벌타", "동반자와 상의해서 정한다"], "answer": 0, "why": "멈춘 공을 바로 위에서 내려다봤을 때 선을 완전히 벗어나야 OB예요. 조금이라도 걸쳐 있으면 OB가 아닙니다.", "ref": "제23조 3항"}, {"id": "ob02", "topic": "ob", "status": "ok", "fig": "ob_line", "q": "공이 OB 선 밖으로 완전히 나갔어요. 벌타는?", "choices": ["1벌타", "2벌타", "벌타 없음, 다시 친다"], "answer": 1, "why": "파크골프의 벌타는 모두 2타예요. 1벌타는 없습니다.", "ref": "제8조 · 제23조"}, {"id": "ob03", "topic": "ob", "status": "ok", "fig": "ob_relief", "q": "OB가 났어요. 공은 어디에 놓고 치나요?", "choices": ["원래 쳤던 자리에서 다시", "나간 지점에서 2클럽 안, 홀컵에 가깝지 않은 쪽", "나간 지점에서 홀컵 쪽으로 2클럽 안"], "answer": 1, "why": "벗어났다고 보는 지점에서 깃대를 보고 서서 양팔을 벌리고, 좌우 2클럽 안에서 홀컵에 가깝지 않은 곳에 놓습니다.", "ref": "제23조 5항"}, {"id": "ob04", "topic": "ob", "status": "ok", "fig": "ob_relief", "q": "OB 처치를 하면서 공을 홀컵 쪽으로 2클럽 넘게 옮겨 놓고 쳤어요.", "choices": ["괜찮다", "2벌타가 더 붙는다", "실격"], "answer": 1, "why": "홀컵에 가깝게 2클럽 넘게 놓으면 처치 위반으로 2벌타가 추가됩니다.", "ref": "제23조 8항 · 벌타표 12-가"}, {"id": "ob05", "topic": "ob", "status": "ok", "q": "OB인지 애매했는데, 동반자에게 확인받지 않고 그냥 쳤어요.", "choices": ["본인 판단이 우선이라 괜찮다", "OB로 본다 — 밖이었다면 2벌타 추가", "다시 치면 된다"], "answer": 1, "why": "애매하면 본인이 먼저 판단하고 동반자 모두의 확인을 받아야 해요. 확인 없이 치면 OB로 간주하고, 실제로 밖이었다면 처치 위반 2벌타가 더 붙습니다.", "ref": "제23조 3항 · 벌타표 12-나"}, {"id": "ob06", "topic": "ob", "status": "ok", "q": "그린 주변에 OB 선과 OB 말뚝이 같이 있어요. 무엇을 기준으로 OB를 볼까요?", "choices": ["OB 선", "OB 말뚝", "공에 더 가까운 쪽"], "answer": 0, "why": "선과 말뚝이 함께 있으면 OB 선이 우선입니다.", "ref": "제23조 4항"}, {"id": "ob07", "topic": "ob", "status": "ok", "q": "그린 옆에서 OB가 났는데, 규칙대로 공을 놓을 자리가 없어요.", "choices": ["원래 쳤던 자리로 돌아간다", "OB 티(별도 표식)에서 친다", "그린 위에 놓는다"], "answer": 1, "why": "놓을 지점이 없으면 대회 측이 마련한 별도 표식(OB 티)에서 칠 수 있어요.", "ref": "제23조 5항 · 제25조"}, {"id": "ob08", "topic": "ob", "status": "ok", "q": "티샷이 장애물에 맞고 튀어서 티잉 그라운드 뒤쪽에 멈췄어요.", "choices": ["그 자리에서 친다", "OB — 뒤 경계선을 벗어난 지점에서 처치", "벌타 없이 티샷 다시"], "answer": 1, "why": "티샷한 공이 티잉 그라운드 뒤에 멈추면 OB로 판정해요. 뒤 경계선을 벗어난 지점에서 깃대를 보고 2클럽 안에 놓고 칩니다.", "ref": "제15-2조 5항 · 벌타표 3-사"}, {"id": "ob10", "topic": "ob", "status": "ok", "q": "공이 숲으로 들어갔어요. 공을 찾는 데 쓸 수 있는 시간은?", "choices": ["1분", "3분", "5분"], "answer": 1, "why": "분실구를 찾는 시간은 3분 안이에요. 예비공이 없어 경기를 못 이어 가면 실격입니다.", "ref": "제23조 1항"}, {"id": "ob11", "topic": "ob", "status": "ok", "q": "공을 못 찾아 분실구로 처리하고 친 뒤에, 원래 공을 찾았어요.", "choices": ["원래 공으로 바꾸고 벌타 취소", "그래도 분실구 — 2벌타 그대로", "두 공 중 좋은 쪽을 고른다"], "answer": 1, "why": "분실구로 처리하고 스트로크를 했다면, 나중에 공을 찾아도 분실구로 처리합니다.", "ref": "제23조 2항"}, {"id": "ob12", "topic": "ob", "status": "ok", "q": "공이 나무 뿌리 사이에 끼어 도저히 칠 수가 없어요.", "choices": ["벌타 없이 옆으로 빼서 친다", "언플레이어블 선언 — 2벌타, 2클럽 안 깃대에 가깝지 않게", "동반자가 대신 빼 준다"], "answer": 1, "why": "칠 수 없으면 스스로 언플레이어블을 선언하고 2벌타를 받아요. 2클럽 안에 칠 곳이 없으면 추가 벌타 없이 이전 샷 쪽으로 물러나 칩니다.", "ref": "제24조 · 벌타표 13"}, {"id": "tee01", "topic": "tee", "status": "ok", "q": "티 없이 공을 잔디 위에 놓고 티샷을 했어요.", "choices": ["괜찮다", "2벌타", "1타 가산"], "answer": 1, "why": "홀마다 티샷은 티 위에 공을 올려놓고 해야 해요. 어기면 2벌타입니다.", "ref": "제15-1조 1·5항 · 벌타표 3-마"}, {"id": "tee02", "topic": "tee", "status": "ok", "fig": "tee_foot", "q": "티샷할 때 한쪽 발끝이 티잉 그라운드 선 밖으로 조금 나갔어요.", "choices": ["발끝 정도는 괜찮다", "2벌타", "다시 친다"], "answer": 1, "why": "발이 일부분이라도 티잉 그라운드 밖으로 벗어나 치면 2벌타예요.", "ref": "제15-1조 3·5항 · 벌타표 3-가"}, {"id": "tee03", "topic": "tee", "status": "ok", "q": "방향을 잡으려고 공 앞에 작은 표시물을 놓고 티샷을 했어요.", "choices": ["괜찮다", "2벌타", "매너 위반(벌타 없음)"], "answer": 1, "why": "방향 표시물을 공 앞에 놓고 티샷하면 2벌타예요. 눈으로 중간 목표를 정해 보는 것은 괜찮습니다.", "ref": "제15-1조 4·5항 · 벌타표 3-바"}, {"id": "tee04", "topic": "tee", "status": "ok", "q": "어드레스하다가 클럽이 공에 살짝 닿아 공이 티에서 떨어졌어요.", "choices": ["1타로 센다", "벌타 없이 다시 올리고 친다", "2벌타"], "answer": 1, "why": "치려는 동작이 아니었는데 클럽이 닿아 떨어진 것이면 타수에 넣지 않고 다시 티샷합니다.", "ref": "제15-1조 6항 · 제15-2조 1항"}, {"id": "tee05", "topic": "tee", "status": "ok", "q": "티샷을 했는데 헤드에 살짝 스치기만 해서 공이 티에서 툭 떨어졌어요.", "choices": ["벌타 없이 다시", "1타로 센다", "2벌타"], "answer": 1, "why": "티샷을 했는데 헤드에 살짝 맞거나 바람 때문에 떨어진 경우는 친 것(스트로크)으로 봅니다.", "ref": "제15-2조 3항 · 벌타표 3-라"}, {"id": "tee06", "topic": "tee", "status": "ok", "q": "티샷 전에 연습 스윙을 하다가 공을 맞혀 버렸어요.", "choices": ["벌타 없이 다시 올린다", "친 것으로 센다 — 멈춘 곳에서 다음 샷", "2벌타 후 다시 티샷"], "answer": 1, "why": "연습 스윙에 공이 맞으면 스트로크한 것으로 보고, 공이 멈춘 곳에서 이어서 칩니다.", "ref": "제15-2조 4항 · 벌타표 3-나"}, {"id": "tee07", "topic": "tee", "status": "ok", "q": "티샷 전에 연습 스윙을 두 번 했어요.", "choices": ["2벌타", "매너 위반 — 타수는 그대로", "괜찮다"], "answer": 1, "why": "연습 스윙은 필요할 때 1회만 해요. 2회 이상은 벌타가 아니라 매너 위반입니다.", "ref": "제15-2조 4항 · 벌타표 3-아"}, {"id": "tee08", "topic": "tee", "status": "ok", "q": "티샷에서 헛스윙을 해서 공을 아예 못 맞혔어요.", "choices": ["1타로 센다", "친 것으로 안 센다 — 대신 매너 위반", "2벌타"], "answer": 1, "why": "공을 못 맞힌 티샷은 스트로크로 세지 않아요. 대신 매너 위반입니다. 일반 골프(헛스윙도 1타)와 달라요.", "ref": "제15-1조 7항 · 벌타표 2-가"}, {"id": "tee09", "topic": "tee", "status": "ok", "q": "티샷이 짧아서 공이 티잉 그라운드 안에 멈췄어요.", "choices": ["티에 다시 올려 친다", "그 자리에서 이어서 세컨드 샷", "1벌타 후 다시"], "answer": 1, "why": "티샷한 공이 티잉 그라운드에 놓이면 그대로 이어서 세컨드 샷을 합니다.", "ref": "제15-2조 2항"}, {"id": "tee10", "topic": "tee", "status": "ok", "q": "경기 당일, 시작 전에 코스 안에서 공을 몇 개 쳐 보며 연습했어요.", "choices": ["괜찮다", "2벌타", "실격"], "answer": 2, "why": "경기 당일 코스 안에서 공을 치는 연습은 안 돼요. 어기면 실격입니다(공을 치지 않는 빈 스윙은 별개).", "ref": "제13조"}, {"id": "tee11", "topic": "tee", "status": "ok", "q": "두 번째 홀, 티샷은 누가 먼저 치나요?", "choices": ["나이가 많은 사람", "앞 홀 타수가 가장 적은 사람", "첫 홀과 같은 순서"], "answer": 1, "why": "다음 홀부터는 앞 홀 최저타수인 사람이 「오너」가 되어 먼저 쳐요. 같으면 그 이전 홀 타수로 가립니다.", "ref": "제14조 1항"}, {"id": "tee12", "topic": "tee", "status": "ok", "q": "티샷이 끝났어요. 두 번째 샷은 누가 먼저 치나요?", "choices": ["티샷 순서 그대로", "깃대에서 가장 먼 공", "깃대에 가장 가까운 공"], "answer": 1, "why": "티샷 다음부터는 깃대에서 가장 먼 공을 가진 사람이 먼저 쳐요. 개인전에서 순서를 어기면 에티켓 위반(무벌타)입니다.", "ref": "제14조 2·3항"}]};
+const FIGS = {"ob_line": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgMzgwIiBmb250LWZhbWlseT0iLWFwcGxlLXN5c3RlbSwgJ0FwcGxlIFNEIEdvdGhpYyBOZW8nLCAnTm90byBTYW5zIEtSJywgc2Fucy1zZXJpZiI+CiAgPHRpdGxlPk9CIOyEoOyXkCDqsbjsuZwg6rO16rO8IOyZhOyghO2eiCDrgpjqsIQg6rO1IOKAlCDsnITsl5DshJwg64K066Ck64uk67O4IOq3uOumvDwvdGl0bGU+CiAgPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSIzODAiIGZpbGw9IiM3ZmIwNjkiLz4KICA8cmVjdCB4PSIzODAiIHdpZHRoPSIyNjAiIGhlaWdodD0iMzgwIiBmaWxsPSIjNWE4ZjRhIi8+CiAgPHRleHQgeD0iMTkwIiB5PSI0MCIgZm9udC1zaXplPSIyMiIgZmlsbD0iIzE0MzIxYSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9IjcwMCI+7L2U7IqkIOyViDwvdGV4dD4KICA8dGV4dCB4PSI1MTAiIHk9IjQwIiBmb250LXNpemU9IjIyIiBmaWxsPSIjZWFmNGU0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iNzAwIj5PQiDqtazsl608L3RleHQ+CiAgPGxpbmUgeDE9IjM4MCIgeTE9IjAiIHgyPSIzODAiIHkyPSIzODAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI4Ii8+CiAgPGxpbmUgeDE9IjM4MCIgeTE9IjAiIHgyPSIzODAiIHkyPSIzODAiIHN0cm9rZT0iI2Q2NDU0MSIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtZGFzaGFycmF5PSIxOCAxNCIvPgogIDwhLS0g6rO1IDE6IOqxuOy5qCAtLT4KICA8Zz4KICAgIDxjaXJjbGUgcj0iMTYiIGN5PSIxMzUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIj4KICAgICAgPGFuaW1hdGUgYXR0cmlidXRlTmFtZT0iY3giIHZhbHVlcz0iMTIwOzM4MDszODAiIGtleVRpbWVzPSIwOzAuMzU7MSIgZHVyPSI3cyIgcmVwZWF0Q291bnQ9ImluZGVmaW5pdGUiLz4KICAgIDwvY2lyY2xlPgogICAgPGcgb3BhY2l0eT0iMCI+CiAgICAgIDxhbmltYXRlIGF0dHJpYnV0ZU5hbWU9Im9wYWNpdHkiIHZhbHVlcz0iMDswOzE7MSIga2V5VGltZXM9IjA7MC4zODswLjQ1OzEiIGR1cj0iN3MiIHJlcGVhdENvdW50PSJpbmRlZmluaXRlIi8+CiAgICAgIDxyZWN0IHg9IjEzMCIgeT0iMTYwIiB3aWR0aD0iMjMwIiBoZWlnaHQ9IjQ0IiByeD0iMTAiIGZpbGw9IiMxZjZmM2YiLz4KICAgICAgPHRleHQgeD0iMjQ1IiB5PSIxOTAiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSI3MDAiPuqxuOy5qCDihpIgT0Ig7JWE64uYPC90ZXh0PgogICAgPC9nPgogIDwvZz4KICA8IS0tIOqztSAyOiDsmYTsoITtnogg64KY6rCQIC0tPgogIDxnPgogICAgPGNpcmNsZSByPSIxNiIgY3k9IjI3NSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiPgogICAgICA8YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJjeCIgdmFsdWVzPSIxMjA7MTIwOzQ0MDs0NDAiIGtleVRpbWVzPSIwOzAuNDU7MC43NTsxIiBkdXI9IjdzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIvPgogICAgPC9jaXJjbGU+CiAgICA8ZyBvcGFjaXR5PSIwIj4KICAgICAgPGFuaW1hdGUgYXR0cmlidXRlTmFtZT0ib3BhY2l0eSIgdmFsdWVzPSIwOzA7MTsxIiBrZXlUaW1lcz0iMDswLjc4OzAuODQ7MSIgZHVyPSI3cyIgcmVwZWF0Q291bnQ9ImluZGVmaW5pdGUiLz4KICAgICAgPHJlY3QgeD0iNDAwIiB5PSIzMDAiIHdpZHRoPSIyMjAiIGhlaWdodD0iNDQiIHJ4PSIxMCIgZmlsbD0iI2IzMjYxZSIvPgogICAgICA8dGV4dCB4PSI1MTAiIHk9IjMzMCIgZm9udC1zaXplPSIyMiIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9IjcwMCI+7JmE7KCE7Z6IIOuwliDihpIgT0I8L3RleHQ+CiAgICA8L2c+CiAgPC9nPgogIDxyZWN0IHk9IjM0NCIgd2lkdGg9IjY0MCIgaGVpZ2h0PSIzNiIgZmlsbD0iIzE0MzIxYSIgb3BhY2l0eT0iMC44NSIvPgogIDx0ZXh0IHg9IjMyMCIgeT0iMzY4IiBmb250LXNpemU9IjE2IiBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7qs7Ug67CU66GcIOychOyXkOyEnCDrgrTroKTri6TrtJAg7ISg7J2EIOyZhOyghO2eiCDrspfslrTrgpjslbwgT0IgKOygnDIz7KGwIDPtla0pPC90ZXh0Pgo8L3N2Zz4K", "ob_relief": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgMzgwIiBmb250LWZhbWlseT0iLWFwcGxlLXN5c3RlbSwgJ0FwcGxlIFNEIEdvdGhpYyBOZW8nLCAnTm90byBTYW5zIEtSJywgc2Fucy1zZXJpZiI+CiAgPHRpdGxlPk9CIOyymOy5mCDigJQg64KY6rCEIOyngOygkOyXkOyEnCDsoozsmrAgMu2BtOufvSDslYgsIO2ZgOy7teyXkCDqsIDquZ3sp4Ag7JWK6rKMPC90aXRsZT4KICA8cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjM4MCIgZmlsbD0iIzdmYjA2OSIvPgogIDxyZWN0IHg9IjAiIHk9IjMwMCIgd2lkdGg9IjY0MCIgaGVpZ2h0PSI4MCIgZmlsbD0iIzVhOGY0YSIvPgogIDxsaW5lIHgxPSIwIiB5MT0iMzAwIiB4Mj0iNjQwIiB5Mj0iMzAwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNyIvPgogIDxsaW5lIHgxPSIwIiB5MT0iMzAwIiB4Mj0iNjQwIiB5Mj0iMzAwIiBzdHJva2U9IiNkNjQ1NDEiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWRhc2hhcnJheT0iMTggMTQiLz4KICA8dGV4dCB4PSI1NjAiIHk9IjM0NSIgZm9udC1zaXplPSIxOCIgZmlsbD0iI2VhZjRlNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9IjcwMCI+T0Ig6rWs7JetPC90ZXh0PgogIDwhLS0g6rmD64yAIC0tPgogIDxjaXJjbGUgY3g9IjMyMCIgY3k9IjQwIiByPSIxMSIgZmlsbD0iIzIyMiIvPgogIDxsaW5lIHgxPSIzMjAiIHkxPSI0MCIgeDI9IjMyMCIgeTI9IjQiIHN0cm9rZT0iI2VlZSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHBhdGggZD0iTTMyMCA0IEwzNDYgMTIgTDMyMCAyMCBaIiBmaWxsPSIjZDY0NTQxIi8+CiAgPCEtLSDrgpjqsIQg7KeA7KCQIC0tPgogIDxnIHN0cm9rZT0iI2IzMjYxZSIgc3Ryb2tlLXdpZHRoPSI1Ij48bGluZSB4MT0iMzA4IiB5MT0iMjg4IiB4Mj0iMzMyIiB5Mj0iMzEyIi8+PGxpbmUgeDE9IjMzMiIgeTE9IjI4OCIgeDI9IjMwOCIgeTI9IjMxMiIvPjwvZz4KICA8dGV4dCB4PSIzMjAiIHk9IjM2OCIgZm9udC1zaXplPSIxNyIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+64KY6rCEIOyngOygkDwvdGV4dD4KICA8IS0tIOq5g+uMgCDrs7TripQg7ISgIC0tPgogIDxsaW5lIHgxPSIzMjAiIHkxPSIyOTAiIHgyPSIzMjAiIHkyPSI1NSIgc3Ryb2tlPSIjMTQzMjFhIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjYgOCIgb3BhY2l0eT0iMCI+CiAgICA8YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJvcGFjaXR5IiB2YWx1ZXM9IjA7MTsxIiBrZXlUaW1lcz0iMDswLjE1OzEiIGR1cj0iOHMiIHJlcGVhdENvdW50PSJpbmRlZmluaXRlIi8+CiAgPC9saW5lPgogIDwhLS0g7JaR7YyUID0g7KKM7JqwIDLtgbTrn70gLS0+CiAgPGcgb3BhY2l0eT0iMCI+CiAgICA8YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJvcGFjaXR5IiB2YWx1ZXM9IjA7MDsxOzEiIGtleVRpbWVzPSIwOzAuMjswLjM7MSIgZHVyPSI4cyIgcmVwZWF0Q291bnQ9ImluZGVmaW5pdGUiLz4KICAgIDxsaW5lIHgxPSIxNzAiIHkxPSIyOTAiIHgyPSI0NzAiIHkyPSIyOTAiIHN0cm9rZT0iIzE0MzIxYSIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgICA8dGV4dCB4PSIyNDUiIHk9IjI4MCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE0MzIxYSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Mu2BtOufvTwvdGV4dD4KICAgIDx0ZXh0IHg9IjM5NSIgeT0iMjgwIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTQzMjFhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4y7YG065+9PC90ZXh0PgogIDwvZz4KICA8IS0tIOuGk+ydhCDsiJgg7J6I64qUIOqzszog64KY6rCEIOyngOygkCDquLDspIAg67CY7JuQIOykkSDtmYDsu7Xrs7Tri6Qg66mA6rGw64KYIOqwmeydgCDsqr0gLS0+CiAgPGcgb3BhY2l0eT0iMCI+CiAgICA8YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJvcGFjaXR5IiB2YWx1ZXM9IjA7MDsxOzEiIGtleVRpbWVzPSIwOzAuNDswLjU7MSIgZHVyPSI4cyIgcmVwZWF0Q291bnQ9ImluZGVmaW5pdGUiLz4KICAgIDxwYXRoIGQ9Ik0xNzAgMjkwIEExNTAgMTUwIDAgMCAxIDQ3MCAyOTAgWiIgZmlsbD0iI2IzMjYxZSIgb3BhY2l0eT0iMC4yNSIvPgogICAgPHRleHQgeD0iMzIwIiB5PSIyMDAiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiM3YTE3MTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSI3MDAiPu2ZgOy7teyXkCDqsIDquYzsm4zsp4DripQg7Kq9IOKAlCDslYgg65CoPC90ZXh0PgogICAgPHJlY3QgeD0iMTcwIiB5PSIyODYiIHdpZHRoPSIzMDAiIGhlaWdodD0iMTAiIGZpbGw9IiMxZjZmM2YiLz4KICA8L2c+CiAgPGcgb3BhY2l0eT0iMCI+CiAgICA8YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJvcGFjaXR5IiB2YWx1ZXM9IjA7MDsxOzEiIGtleVRpbWVzPSIwOzAuNjU7MC43NTsxIiBkdXI9IjhzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIvPgogICAgPGxpbmUgeDE9IjE0NSIgeTE9IjExMCIgeDI9IjE5NiIgeTI9IjI3MiIgc3Ryb2tlPSIjMWY2ZjNmIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgIDxjaXJjbGUgY3g9IjIwMCIgY3k9IjI4NCIgcj0iMTEiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8cmVjdCB4PSIyMCIgeT0iNzAiIHdpZHRoPSIyNTAiIGhlaWdodD0iNDAiIHJ4PSIxMCIgZmlsbD0iIzFmNmYzZiIvPgogICAgPHRleHQgeD0iMTQ1IiB5PSI5NyIgZm9udC1zaXplPSIxOCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9IjcwMCI+7KKM7JqwIDLtgbTrn70g7JWILCDqsIDquZ3sp4Ag7JWK6rKMPC90ZXh0PgogIDwvZz4KPC9zdmc+Cg==", "tee_foot": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgMzgwIiBmb250LWZhbWlseT0iLWFwcGxlLXN5c3RlbSwgJ0FwcGxlIFNEIEdvdGhpYyBOZW8nLCAnTm90byBTYW5zIEtSJywgc2Fucy1zZXJpZiI+CiAgPHRpdGxlPu2LsOyeiSDqt7jrnbzsmrTrk5wg67CW7Jy866GcIOuCmOqwhCDrsJwg4oCUIDLrsoztg4A8L3RpdGxlPgogIDxyZWN0IHdpZHRoPSI2NDAiIGhlaWdodD0iMzgwIiBmaWxsPSIjN2ZiMDY5Ii8+CiAgPHJlY3QgeD0iMTQwIiB5PSI3MCIgd2lkdGg9IjM2MCIgaGVpZ2h0PSIyMzAiIGZpbGw9IiM5Y2M3OGEiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI2Ii8+CiAgPHRleHQgeD0iMzIwIiB5PSI1NSIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzE0MzIxYSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9IjcwMCI+7Yuw7J6JIOq3uOudvOyatOuTnDwvdGV4dD4KICA8Y2lyY2xlIGN4PSIzMjAiIGN5PSIxODUiIHI9IjEzIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0g7Jm867CcKOyViCkgLS0+CiAgPGVsbGlwc2UgY3g9IjI3MCIgY3k9IjIzMCIgcng9IjE2IiByeT0iMzQiIGZpbGw9IiMzYjNiM2IiLz4KICA8IS0tIOyYpOuluOuwnDog7JWIIOKGkiDrsJbsnLzroZwg66+464GE65+s7KeQIC0tPgogIDxlbGxpcHNlIHJ4PSIxNiIgcnk9IjM0IiBjeT0iMjMwIiBmaWxsPSIjM2IzYjNiIj4KICAgIDxhbmltYXRlIGF0dHJpYnV0ZU5hbWU9ImN4IiB2YWx1ZXM9IjM3MDszNzA7MzcwIiBkdXI9IjZzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIvPgogICAgPGFuaW1hdGUgYXR0cmlidXRlTmFtZT0iY3kiIHZhbHVlcz0iMjMwOzIzMDsyOTA7MjkwIiBrZXlUaW1lcz0iMDswLjM7MC41OzEiIGR1cj0iNnMiIHJlcGVhdENvdW50PSJpbmRlZmluaXRlIi8+CiAgICA8YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJmaWxsIiB2YWx1ZXM9IiMzYjNiM2I7IzNiM2IzYjsjYjMyNjFlOyNiMzI2MWUiIGtleVRpbWVzPSIwOzAuNDU7MC41OzEiIGR1cj0iNnMiIHJlcGVhdENvdW50PSJpbmRlZmluaXRlIi8+CiAgPC9lbGxpcHNlPgogIDxnIG9wYWNpdHk9IjAiPgogICAgPGFuaW1hdGUgYXR0cmlidXRlTmFtZT0ib3BhY2l0eSIgdmFsdWVzPSIwOzA7MTsxIiBrZXlUaW1lcz0iMDswLjU7MC41ODsxIiBkdXI9IjZzIiByZXBlYXRDb3VudD0iaW5kZWZpbml0ZSIvPgogICAgPHJlY3QgeD0iMzkwIiB5PSIzMjAiIHdpZHRoPSIyMzAiIGhlaWdodD0iNDQiIHJ4PSIxMCIgZmlsbD0iI2IzMjYxZSIvPgogICAgPHRleHQgeD0iNTA1IiB5PSIzNTAiIGZvbnQtc2l6ZT0iMjEiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSI3MDAiPuuwnOuBneunjCDrgpjqsIDrj4QgMuuyjO2DgDwvdGV4dD4KICA8L2c+Cjwvc3ZnPgo="};
+const YT = "https://www.youtube.com/@parkgolfhansu";
+const app = document.getElementById('app');
+document.getElementById('upd').textContent = BANK.updated;
+const KEY = 'pg-rules-wrong-v1';
+const loadWrong = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } };
+const saveWrong = ids => { try { localStorage.setItem(KEY, JSON.stringify(ids)); } catch (e) {} };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const NO = ['①','②','③','④'];
+let run = null;
+
+function home() {
+  const wrong = loadWrong();
+  const byTopic = t => BANK.questions.filter(q => q.topic === t.id);
+  app.innerHTML = `
+    <section class="card">
+      <p style="margin-top:0">풀고 싶은 묶음을 고르세요. 한 문제씩 풀면 바로 정답과 이유가 나와요.</p>
+      <div class="topics">
+        ${BANK.topics.map(t => `<button class="big" data-t="${t.id}">${esc(t.name)}<small>${byTopic(t).length}문제</small></button>`).join('')}
+        <button class="big" data-t="*">전체 섞어서 풀기<small>${BANK.questions.length}문제</small></button>
+        ${wrong.length ? `<button class="big primary" data-t="wrong">틀린 문제만 다시 (${wrong.length})</button>` : ''}
+      </div>
+    </section>
+    <a class="big yt" href="${YT}" target="_blank" rel="noopener">▶ 상황을 3D 영상으로 보기 — 유튜브 「파크골프 한 수」</a>`;
+  app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => start(b.dataset.t));
+}
+
+function start(t) {
+  let qs = t === '*' ? shuffle(BANK.questions.slice())
+         : t === 'wrong' ? BANK.questions.filter(q => loadWrong().includes(q.id))
+         : BANK.questions.filter(q => q.topic === t);
+  run = { qs, i: 0, right: 0, missed: [] };
+  show();
+}
+
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+function show() {
+  const { qs, i } = run;
+  if (i >= qs.length) return done();
+  const q = qs[i];
+  app.innerHTML = `
+    <section class="card" aria-live="polite">
+      <div class="meta"><span>${i + 1} / ${qs.length}</span><span>맞힌 문제 ${run.right}</span></div>
+      <div class="progress"><i style="width:${(i / qs.length) * 100}%"></i></div>
+      <p class="q">${esc(q.q)}</p>
+      <div class="choices">
+        ${q.choices.map((c, k) => `<button class="big choice" data-k="${k}"><span class="no">${NO[k]}</span><span>${esc(c)}</span></button>`).join('')}
+      </div>
+      <div id="fb"></div>
+    </section>`;
+  app.querySelectorAll('.choice').forEach(b => b.onclick = () => answer(q, +b.dataset.k));
+  window.scrollTo({ top: 0 });
+}
+
+function answer(q, k) {
+  const ok = k === q.answer;
+  const wrong = new Set(loadWrong());
+  if (ok) { run.right++; wrong.delete(q.id); } else { run.missed.push(q); wrong.add(q.id); }
+  saveWrong([...wrong]);
+  app.querySelectorAll('.choice').forEach(b => {
+    const kk = +b.dataset.k; b.disabled = true;
+    if (kk === q.answer) b.classList.add('right'); else if (kk === k) b.classList.add('wrong');
+  });
+  const fig = q.fig && FIGS[q.fig] ? `<figure><img src="${FIGS[q.fig]}" alt="${esc(q.q)} — 설명 그림"></figure>` : '';
+  const last = run.i + 1 >= run.qs.length;
+  document.getElementById('fb').innerHTML = `
+    <p class="verdict ${ok ? 'ok' : 'no'}">${ok ? '정답이에요!' : `아쉬워요 — 정답은 ${NO[q.answer]}`}</p>
+    <p class="why">${esc(q.why)}</p>
+    <p class="ref">근거: 경기규칙 ${esc(q.ref)}</p>
+    ${fig}
+    <div class="row" style="margin-top:14px"><button class="big primary" id="next">${last ? '결과 보기' : '다음 문제'}</button></div>`;
+  const nx = document.getElementById('next'); nx.onclick = () => { run.i++; show(); }; nx.focus();
+}
+
+function done() {
+  const { qs, right, missed } = run;
+  app.innerHTML = `
+    <section class="card">
+      <p style="margin:0">${qs.length}문제 중</p>
+      <p class="score">${right}개 정답</p>
+      ${missed.length ? `<p>틀린 문제</p><ul class="review">${missed.map(q => `<li>${esc(q.q)}<br><span class="ref">정답 ${NO[q.answer]} ${esc(q.choices[q.answer])} · ${esc(q.ref)}</span></li>`).join('')}</ul>` : '<p>모두 맞히셨어요. 동호회 단톡방에 공유해 보세요!</p>'}
+      <div class="row">
+        ${missed.length ? '<button class="big primary" id="again">틀린 문제만 다시</button>' : ''}
+        <button class="big" id="home">처음으로</button>
+      </div>
+    </section>
+    <a class="big yt" href="${YT}" target="_blank" rel="noopener">▶ 헷갈린 상황, 3D 영상으로 보기</a>`;
+  const a = document.getElementById('again'); if (a) a.onclick = () => start('wrong');
+  document.getElementById('home').onclick = home;
+}
+
+home();
+</script>
+</body>
+</html>
