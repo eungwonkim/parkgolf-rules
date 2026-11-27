@@ -39,7 +39,7 @@
       el.querySelector('.fb').innerHTML = `
         <p class="verdict ${ok ? 'ok' : 'no'}">${ok ? '정답이에요!' : `아쉬워요 — 정답은 ${NO[q.answer]}`}</p>
         <p>${esc(q.why)}</p>
-        <p class="refs">근거: 경기규칙 ${esc(q.ref)}${doc}</p>${fig}
+        <p class="refs">근거: ${/^(제|벌타)/.test(q.ref) ? '경기규칙 ' : ''}${esc(q.ref)}${doc}</p>${fig}
         <div class="row"><button class="big primary nx">${last ? '결과 보기' : '다음 문제'}</button></div>`;
       const nx = el.querySelector('.nx'); nx.onclick = () => { st.i++; show(); if (opt.onStep) opt.onStep(); }; nx.focus();
     }
